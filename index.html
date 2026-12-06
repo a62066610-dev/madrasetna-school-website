@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>جداول المدرسة</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+</head>
+<body>
+
+<h1>📚 جداول الحصص</h1>
+
+<div class="box">
+  <p>أي حد يقدر يشوف الجدول هنا عادي من غير باسورد</p>
+  
+  <button class="btn up" onclick="openPassword('upload')">📤 رفع ملف</button>
+  <button class="btn del" onclick="openPassword('delete')">🗑️ حذف الملف</button>
+
+  <input type="file" id="fileInput" accept=".pdf,.jpg,.png,.jpeg" hidden>
+
+  <hr>
+  <div id="viewer"><p>لسه مفيش جدول مرفوع</p></div>
+</div>
+
+<!-- نافذة الباسورد -->
+<div id="passBox" class="modal" style="display:none">
+  <div class="modal-content">
+    <h3>اكتب الباسورد</h3>
+    <input type="password" id="passInput" placeholder="••••••••">
+    <br>
+    <button class="btn up" onclick="checkPassword()">دخول</button>
+    <button class="btn del" onclick="closePassword()">إلغاء</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+</body>
+</html>
